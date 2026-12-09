@@ -1,4 +1,4 @@
-# Activity 4 - Pseudocode
+# TASK 1 - Pseudocode
 
 ## Linear Search
 ```
