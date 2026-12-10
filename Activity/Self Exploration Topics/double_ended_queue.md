@@ -25,28 +25,5 @@ Class Deque
 ```
 
 ## Dry Run
-```text
-Initially: []
+<img width="600" alt="image" src="https://github.com/user-attachments/assets/95105f6d-a817-410f-b6ab-4b22fb9c96fb" />
 
-insert_rear(10)  -> [10]
-insert_rear(20)  -> [10,20]
-insert_front(5)  -> [5,10,20]
-insert_rear(30)  -> [5,10,20,30]
-
-delete_front():
-Remove 5 -> [10,20,30]
-
-delete_rear():
-Remove 30 -> [10,20]
-
-Front = a[0] = 10
-Rear = a[2-1] = 20
-Size = 4-2 = 2
-```
-
-## Output
-```text
-Deque: [10,20]
-Front: 10
-Rear: 20
-```
