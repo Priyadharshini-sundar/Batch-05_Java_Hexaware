@@ -22,26 +22,5 @@ Function is_balanced(node)
 ```
 
 ## Dry Run
-```text
-        40
-       /  \
-      20   60
-     /  \
-    10   30
+<img width="600" alt="image" src="https://github.com/user-attachments/assets/9157a2c8-df97-44cb-9fe2-fe270db813ae" />
 
-height(10) = 1
-height(30) = 1
-height(60) = 1
-
-height(20) = 1 + max(1,1) = 2
-
-Balance at 20 = 1-1 = 0
-Balance at 40 = 2-1 = 1
-
-All balance differences <= 1
-```
-
-## Output
-```text
-Balanced Tree: True
-```
