@@ -27,43 +27,5 @@ Function insert(key)
 ```
 
 ## Dry Run
-```text
-Input: [10,17,24]
-size = 7
+<img width="600" alt="image" src="https://github.com/user-attachments/assets/b23fcaf2-2b93-49c1-b3c8-4f0ca9cf95ab" />
 
-Insert 10:
-h1 = 10 MOD 7 = 3
-h2 = 1 + (10 MOD 6) = 5
-
-i = 0
-(3+0*5) MOD 7 = 3
-Place 10 at index 3
-
-Insert 17:
-h1 = 17 MOD 7 = 3
-h2 = 1 + (17 MOD 6) = 6
-
-i = 0
-(3+0*6) MOD 7 = 3 -> Collision
-
-i = 1
-(3+1*6) MOD 7 = 2
-Place 17 at index 2
-
-Insert 24:
-h1 = 24 MOD 7 = 3
-h2 = 1 + (24 MOD 6) = 1
-
-i = 0
-(3+0*1) MOD 7 = 3 -> Collision
-
-i = 1
-(3+1*1) MOD 7 = 4
-Place 24 at index 4
-```
-
-## Output
-```text
-Index: 0   1   2   3   4   5   6
-Value: -   -  17  10  24   -   -
-```
