@@ -16,29 +16,8 @@ Function insertion_sort(a)
 ```
 
 ## Dry Run
-```text
-a = [42,17,35,8,26]
+<img width="600" alt="image" src="https://github.com/user-attachments/assets/6c5a8a2d-4209-4bb1-9761-c1fd8dceee66" />
 
-Pass 1: key = 17
-42 > 17 -> Shift 42
-[17,42,35,8,26]
-
-Pass 2: key = 35
-42 > 35 -> Shift 42
-17 < 35 -> Insert
-[17,35,42,8,26]
-
-Pass 3: key = 8
-42,35,17 > 8 -> Shift
-[8,17,35,42,26]
-
-Pass 4: key = 26
-42,35 > 26 -> Shift
-17 < 26 -> Insert
-[8,17,26,35,42]
-
-Comparisons = 1+2+3+3 = 9
-```
 
 ## Merge Sort - Pseudocode
 ```text
@@ -70,29 +49,7 @@ Function merge(l,r)
 ```
 
 ## Dry Run
-```text
-[42,17,35,8,26]
-        /       \
-   [42,17]    [35,8,26]
-    /   \      /    \
-  [42] [17]  [35]  [8,26]
-                    /  \
-                   [8] [26]
-
-Merge:
-42 > 17 -> [17,42]
-8 < 26  -> [8,26]
-35 > 8 and 26 -> [8,26,35]
-
-Final merge:
-17 > 8  -> Take 8
-17 < 26 -> Take 17
-42 > 26 -> Take 26
-42 > 35 -> Take 35
-Copy 42
-
-Comparisons = 1+1+2+4 = 8
-```
+<img width="600" alt="image" src="https://github.com/user-attachments/assets/3882c1f9-b8a9-45fc-8438-46c31bc86508" />
 
 ## Output
 ```text
