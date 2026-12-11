@@ -26,24 +26,7 @@ Class Stack
 ```
 
 ## Dry Run
-```text
-Initially: []
+<img width="600" alt="image" src="https://github.com/user-attachments/assets/cfc6c492-0697-4f05-85d7-7bd64eebf026" />
 
-push(10) -> [10]
-push(20) -> [10,20]
-push(30) -> [10,20,30]
 
-pop() -> Remove 30
-Stack = [10,20]
-
-peek() -> a[2-1] = a[1] = 20
-size() -> 2
-is_empty() -> False
-```
-
-## Output
-```text
-Popped = 30
-Top = 20
-Size = 2
 ```
