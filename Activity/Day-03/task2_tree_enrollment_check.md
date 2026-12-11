@@ -25,13 +25,6 @@ Function enroll(root,learner,category)
 
 ## Dry Run
 ```text
-Illustrative BST:
-
-        Programming
-        /         \
-      Cloud        Web
-      /   \
-     AI   Data
 
 Search Data:
 Data < Programming -> Left
