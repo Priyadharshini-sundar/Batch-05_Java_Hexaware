@@ -16,23 +16,5 @@ Function drop(name)
 ```
 
 ## Dry Run
-```text
-Anu   : 0 < 4 -> [Anu]
-Ravi  : 1 < 4 -> [Anu,Ravi]
-Meena : 2 < 4 -> [Anu,Ravi,Meena]
-John  : 3 < 4 -> [Anu,Ravi,Meena,John]
-Sara  : 4 < 4 -> False (Batch full)
+<img width="600" alt="image" src="https://github.com/user-attachments/assets/db1821f4-730f-4531-b6c8-193999f08d84" />
 
-drop(Ravi)
-[Anu,Meena,John]
-
-Remaining seats = 4-3 = 1
-Seat 1 = a[0] = Anu
-```
-
-## Output
-```text
-[Anu,Meena,John]
-Sara: Batch full
-Seat 1: Anu
-```
