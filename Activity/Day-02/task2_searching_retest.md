@@ -13,24 +13,5 @@ Function needs_retest(batch,pass_mark)
 ```
 
 ## Dry Run
-```text
-pass_mark = 40
-result = []
+<img width="600" alt="image" src="https://github.com/user-attachments/assets/bd936954-b08f-44c0-9fb7-5dd4a1f37dd0" />
 
-Anu    : 72 < 40 -> False
-Bala   : 35 < 40 -> True
-result = [Bala]
-
-Chitra : 88 < 40 -> False
-Dev    : 28 < 40 -> True
-result = [Bala,Dev]
-
-Esha   : 64 < 40 -> False
-
-Total comparisons = 5
-```
-
-## Output
-```text
-[Bala,Dev]
-```
