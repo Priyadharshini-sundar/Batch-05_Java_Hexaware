@@ -13,30 +13,5 @@ Function leaderboard(a)
 ```
 
 ## Dry Run
-```text
-Input:
-Anu    = 80
-Bala   = 75
-Chitra = 80
-Dev    = 92
-Esha   = 75
+<img width="600" alt="image" src="https://github.com/user-attachments/assets/d040b353-d90b-4da6-966b-4527046bcbfd" />
 
-Sort by name:
-Anu,Bala,Chitra,Dev,Esha
-
-Sort by marks:
-92 > 80 = 80 > 75 = 75
-
-Dev,Anu,Chitra,Bala,Esha
-
-Equal marks retain alphabetical order.
-```
-
-## Output
-```text
-1 Dev     92
-2 Anu     80
-3 Chitra  80
-4 Bala    75
-5 Esha    75
-```
