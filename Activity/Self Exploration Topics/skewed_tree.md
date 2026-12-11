@@ -17,39 +17,4 @@ Function insert(node,x)
 ```
 
 ## Dry Run
-```text
-Input: [10,20,30,40]
-
-Insert 10 -> Root
-
-Insert 20:
-20 > 10 -> Right
-
-Insert 30:
-30 > 10 -> Right
-30 > 20 -> Right
-
-Insert 40:
-40 > 10 -> Right
-40 > 20 -> Right
-40 > 30 -> Right
-
-Final Tree:
-
-10
-  \
-   20
-     \
-      30
-        \
-         40
-
-Height = 4 nodes
-Edges = 4-1 = 3
-```
-
-## Output
-```text
-Right Skewed Tree
-10 -> 20 -> 30 -> 40
-```
+<img width="600" alt="image" src="https://github.com/user-attachments/assets/6fe47980-325b-4d8a-8267-b8ce3193615e" />
