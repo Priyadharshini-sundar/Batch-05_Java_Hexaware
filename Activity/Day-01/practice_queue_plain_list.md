@@ -26,25 +26,7 @@ Class Queue
 ```
 
 ## Dry Run
-```text
-Initially: []
+<img width="600" alt="image" src="https://github.com/user-attachments/assets/65b5ab18-de6b-451a-b776-364517f7915a" />
 
-enqueue(A) -> [A]
-enqueue(B) -> [A,B]
-enqueue(C) -> [A,B,C]
 
-dequeue() -> Remove A
-B and C shift left
-Queue = [B,C]
-
-Number of shifts = 3-1 = 2
-peek() = B
-size() = 2
-```
-
-## Output
-```text
-Removed = A
-Front = B
-Size = 2
 ```
