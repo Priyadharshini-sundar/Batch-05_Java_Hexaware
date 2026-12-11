@@ -15,30 +15,5 @@ Function insert_sorted(a,x)
 ```
 
 ## Dry Run
-```text
-a = [101,104,108,115,120]
-x = 110
+<img width="600" alt="image" src="https://github.com/user-attachments/assets/67428a5b-4687-456f-bb81-b84b460da26b" />
 
-Append 110
-[101,104,108,115,120,110]
-
-j = 6-2 = 4
-
-120 > 110 -> Shift
-[101,104,108,115,120,120]
-j = 3
-
-115 > 110 -> Shift
-[101,104,108,115,115,120]
-j = 2
-
-108 > 110 -> False
-
-a[j+1] = a[3] = 110
-Total shifts = 2
-```
-
-## Output
-```text
-[101,104,108,110,115,120]
-```
