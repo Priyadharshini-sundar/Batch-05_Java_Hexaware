@@ -45,41 +45,5 @@ Function topo_dfs(g)
     Return Reverse(order)
 ```
 
-## Dry Run
-```text
-Example prerequisite graph:
-Basics -> OOP,DS
-DB     -> Web
-OOP    -> Web
-DS     -> Algo
-Web    -> Capstone
-Algo   -> Capstone
-
-Initial indegree:
-Basics=0, DB=0, OOP=1, DS=1
-Web=2, Algo=1, Capstone=2
-
-BFS:
-Queue = [Basics,DB]
-
-Basics -> OOP:1-1=0, DS:1-1=0
-Queue = [DB,OOP,DS]
-
-DB -> Web:2-1=1
-OOP -> Web:1-1=0
-DS -> Algo:1-1=0
-Web -> Capstone:2-1=1
-Algo -> Capstone:1-1=0
-Capstone -> Done
-
-DFS finishing order:
-Capstone,Web,OOP,Algo,DS,Basics,DB
-
-Reverse finishing order.
-```
-
-## Output
-```text
-BFS: Basics,DB,OOP,DS,Web,Algo,Capstone
-DFS: DB,Basics,DS,Algo,OOP,Web,Capstone
+,Capstone
 ```
